@@ -121,14 +121,25 @@
       background: #888;
       cursor: not-allowed;
     }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      color: #888;
+      font-size: 14px;
+      border-top: 1px solid #222;
+    }
   </style>
 </head>
+
 <body>
   <div class="container">
     <h1>Premium Pass Shop</h1>
+
     <div class="grid">
 
-      <!-- Example Pass Items -->
       <div class="card">
         <div class="title">60 Days</div>
         <div class="price">90 Robux</div>
@@ -202,10 +213,16 @@
   <div id="popup">
     <div id="popupContent">
       <h2>Purchase Reminder</h2>
-      <p>After purchasing, send a screenshot of your purchase to:<br><b>PhaseZeropremiumshop@proton.me</b></p>
+      <p>After purchasing, send a screenshot to:<br><b>PhaseZeropremiumshop@proton.me</b></p>
       <button id="popupOk" disabled>OK (5)</button>
     </div>
   </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 PhaseZero. All rights reserved.<br>
+    Unauthorized copying, reproduction, or distribution of this content is strictly prohibited.
+  </footer>
 
   <script>
     let targetUrl = '';
@@ -237,5 +254,6 @@
       window.open(targetUrl, '_blank');
     });
   </script>
+
 </body>
 </html>
